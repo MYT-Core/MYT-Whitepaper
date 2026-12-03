@@ -33,4 +33,4 @@ third-party audit has been performed.
 Sections 12–14 of whitepaper v1.5 describe the implemented scope and the
 remaining roadmap, including balance-range and counterparty-blind proofs.
 
-Current MYT Core release: [v1.1.0-mainnet](https://github.com/MYT-Core/MYT/releases/tag/v1.1.0-mainnet) (upstream Monero security fixes up to v0.18.5.4, RandomX v1.2.3, mainnet checkpoints; no consensus changes).
+Current MYT Core release: [v1.1.1-mainnet](https://github.com/MYT-Core/MYT/releases/tag/v1.1.1-mainnet) (security and maintenance update on top of v1.1.0-mainnet: upstream Monero security fixes up to v0.18.5.4, RandomX v1.2.3, mainnet checkpoints; no consensus changes).
