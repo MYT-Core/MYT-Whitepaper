@@ -1,7 +1,7 @@
-# MYT Whitepaper — v1.4 (summary)
+# MYT Whitepaper — v1.5 (summary)
 
-Canonical PDF: [MYT_Whitepaper_v1.4.pdf](./MYT_Whitepaper_v1.4.pdf) ·
-editable source: [source/whitepaper-v1.4.html](./source/whitepaper-v1.4.html)
+Canonical PDF: [MYT_Whitepaper_v1.5.pdf](./MYT_Whitepaper_v1.5.pdf) ·
+editable source: [source/whitepaper-v1.5.html](./source/whitepaper-v1.5.html)
 
 This Markdown file is a short summary of the canonical PDF. If the two differ, the PDF wins.
 
@@ -42,13 +42,13 @@ with the size of the decoy pool.
 | 4C | Identity ↔ settlement address binding | Released (v0.3.0) |
 | 4D | Payment requests, invoices, API billing | Released (v0.4.0) |
 | 4E | Signed opinions, revocations, local reputation policy | Released (v0.5.0 / v0.5.1) |
-| 4F | BBS selective disclosure of reputation claims | Release candidate; external review pending |
+| 4F | BBS selective disclosure of reputation claims | Released (v0.6.0); no independent third-party audit |
 
 ## Selective disclosure
 
 Live in the wallet: transaction proofs, spend proofs and reserve proofs. Released in MYT Machine:
-invoice-bound payment evidence. In release-candidate review: threshold claims such as “at least 25
-verified settlements”. Planned: zero-knowledge balance-range audits and counterparty-blind proofs.
+invoice-bound payment evidence and threshold claims such as “at least 25 verified settlements”
+(4F, no independent third-party audit). Planned: zero-knowledge balance-range audits and counterparty-blind proofs.
 
 ## Changelog
 
@@ -59,3 +59,4 @@ verified settlements”. Planned: zero-knowledge balance-range audits and counte
 - v1.4: Corrected version labels and section references; consistent ring sizes; MYT Machine
   phases 4A–4F and their status; live wallet proofs; testnet/stagenet ports; remote-wallet guidance;
   build reproducibility stated as in progress; editable HTML source and PDF build script added
+- v1.5: MYT Machine 4F released (v0.6.0); MYT Core 1.1.0; signed checksums and release key
